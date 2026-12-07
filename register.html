@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>রেজিস্ট্রেশন - LAB Garuria</title>
+<style>
+body{font-family:Hind Siliguri,sans-serif;background:#f1f5f9;display:flex;justify-content:center;padding:20px}
+.box{background:white;padding:25px;border-radius:12px;width:100%;max-width:380px;box-shadow:0 5px 20px rgba(0,0,0,0.1)}
+input{width:94%;padding:12px;margin:8px 0;border:2px solid #ddd;border-radius:8px;font-size:16px}
+button{width:100%;padding:13px;background:#16a34a;color:white;border:none;border-radius:8px;font-size:18px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="box">
+  <h2 style="text-align:center">📝 রেজিস্ট্রেশন করুন</h2>
+  <input id="name" placeholder="আপনার নাম">
+  <input id="phone" type="tel" placeholder="মোবাইল নাম্বার - 01XXXXXXXXX">
+  <input id="pass" type="password" inputmode="numeric" placeholder="পাসওয়ার্ড - শুধু নাম্বার">
+  <button onclick="doRegister()">রেজিস্ট্রেশন করুন</button>
+  <p id="msg" style="text-align:center;color:green"></p>
+  <p style="text-align:center">আগে রেজিস্ট্রেশন করেছেন? <a href="login.html">লগইন করুন</a></p>
+</div>
+
+<script>
+function doRegister(){
+  var name = document.getElementById('name').value;
+  var phone = document.getElementById('phone').value;
+  var pass = document.getElementById('pass').value;
+  if(name=="" || phone=="" || pass==""){
+    alert("সব ঘর পূরণ করুন!");
+    return;
+  }
+  var user = {name:name, phone:phone, pass:pass};
+  localStorage.setItem('user_'+phone, JSON.stringify(user));
+  document.getElementById('msg').innerText = "✅ হয়ে গেছে " + name + "! এখন লগইন করতে পারবেন।";
+}
+</script>
+</body>
+</html>
