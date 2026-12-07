@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="IAB Garuria - সত্যের সন্ধানে, নির্ভীক সংবাদ প্রকাশে">
+  <title>IAB Garuria | সংবাদ পোর্টাল</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="topline"><span id="today"></span><span>সত্যের সন্ধানে, নির্ভীক সংবাদ প্রকাশে</span></div>
+  <div class="brand-row">
+    <a class="brand" href="index.html"><span class="brand-mark">IG</span><span><b>IAB GARURIA</b><small>অনলাইন সংবাদ পোর্টাল</small></span></a>
+    <a class="admin-link" href="admin.html">অ্যাডমিন লগইন</a>
+  </div>
+</header>
+<nav class="main-nav"><div class="nav-inner">
+  <a class="active" href="#" data-category="সব">প্রচ্ছদ</a>
+  <a href="#" data-category="জাতীয়">জাতীয়</a><a href="#" data-category="রাজনীতি">রাজনীতি</a>
+  <a href="#" data-category="সারাদেশ">সারাদেশ</a><a href="#" data-category="বাকেরগঞ্জ">বাকেরগঞ্জ</a>
+  <a href="#" data-category="গারুড়িয়া">গারুড়িয়া</a><a href="#" data-category="ইসলাম">ইসলাম</a>
+  <a href="#" data-category="খেলাধুলা">খেলাধুলা</a><a href="#" data-category="আন্তর্জাতিক">আন্তর্জাতিক</a>
+</div></nav>
+<main class="wrap">
+  <div class="breaking"><strong>ব্রেকিং নিউজ</strong><div class="ticker"><div id="tickerText">সর্বশেষ সংবাদ জানতে IAB Garuria-এর সঙ্গে থাকুন</div></div></div>
+  <section class="hero-area">
+    <div><div class="section-heading"><h2>সর্বশেষ সংবাদ</h2><span>Latest News</span></div><div id="featured" class="featured"><p class="muted">সংবাদ লোড হচ্ছে...</p></div></div>
+    <aside class="side-panel"><h3>জনপ্রিয় বিভাগ</h3><div id="categoryList"></div><div class="notice"><b>IAB GARURIA</b><p>আপনার এলাকার নির্ভরযোগ্য সংবাদ ও গুরুত্বপূর্ণ আপডেট পড়ুন আমাদের সঙ্গে।</p></div></aside>
+  </section>
+  <section id="newsSection" class="news-section"><div class="section-heading"><h2 id="listTitle">সকল সংবাদ</h2><span id="newsCount"></span></div>
+    <div class="search-row"><input id="searchInput" type="search" placeholder="সংবাদের শিরোনাম খুঁজুন..."><button id="searchBtn">খুঁজুন</button></div>
+    <div id="newsGrid" class="news-grid"><p class="muted">সংবাদ লোড হচ্ছে...</p></div>
+    <p id="emptyState" class="empty hidden">এই বিভাগে এখনো কোনো সংবাদ প্রকাশিত হয়নি।</p>
+  </section>
+  <section id="articleView" class="article-view hidden"><button id="backBtn" class="back-btn">← সব সংবাদে ফিরে যান</button><article id="articleContent"></article></section>
+</main>
+<footer><div class="footer-brand">IAB GARURIA</div><p>সত্যের সন্ধানে, নির্ভীক সংবাদ প্রকাশে</p><p>গারুড়িয়া, বাকেরগঞ্জ, বরিশাল, বাংলাদেশ</p><small>© <span id="year"></span> IAB Garuria। সর্বস্বত্ব সংরক্ষিত।</small></footer>
+<script type="module" src="app.js"></script>
+</body></html>

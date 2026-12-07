@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>অ্যাডমিন প্যানেল | IAB Garuria</title><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><style>
+.admin-wrap{max-width:1000px;margin:25px auto;padding:0 15px}.admin-box{background:#fff;padding:22px;border-radius:9px;box-shadow:0 3px 14px #1232;margin-bottom:20px}.admin-box h2{color:#075b3a;margin-top:0}.field{margin:12px 0}.field label{display:block;font-weight:600;margin-bottom:5px}.field textarea{min-height:130px;resize:vertical}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.login-box{max-width:430px;margin:55px auto}.status{padding:10px;border-radius:5px;background:#eff8f2;margin:12px 0}.danger{background:#b52d2d}.news-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #e5ebe7;padding:12px 0}.news-row small{display:block;color:#748078}.row-actions{display:flex;gap:7px}.secondary{border:1px solid #087747;color:#087747;background:#fff;border-radius:5px;padding:6px 11px;font:inherit;cursor:pointer}.danger-outline{border-color:#b52d2d;color:#b52d2d}.hidden{display:none!important}@media(max-width:600px){.form-grid{grid-template-columns:1fr}.news-row{align-items:flex-start;flex-direction:column}}
+</style></head><body>
+<header class="site-header"><div class="brand-row"><a class="brand" href="index.html"><span class="brand-mark">IG</span><span><b>IAB GARURIA</b><small>অ্যাডমিন ড্যাশবোর্ড</small></span></a><a class="admin-link" href="index.html">সাইট দেখুন</a></div></header>
+<main class="admin-wrap">
+<section id="loginPanel" class="admin-box login-box"><h2>অ্যাডমিন লগইন</h2><p>অনুমোদিত অ্যাডমিন ইমেইল ও পাসওয়ার্ড ব্যবহার করুন।</p>
+<form id="loginForm"><div class="field"><label>ইমেইল</label><input id="email" type="email" required autocomplete="username"></div><div class="field"><label>পাসওয়ার্ড</label><input id="password" type="password" required autocomplete="current-password"></div><button class="primary" type="submit">লগইন করুন</button></form><p id="loginMessage" class="status hidden"></p></section>
+<section id="dashboard" class="hidden">
+<div class="admin-box"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2>নিউজ ড্যাশবোর্ড</h2><button id="logoutBtn" class="secondary">লগআউট</button></div><p id="adminStatus" class="status">আপনি অ্যাডমিন হিসেবে প্রবেশ করেছেন।</p></div>
+<div class="admin-box"><h2 id="formTitle">নতুন সংবাদ প্রকাশ</h2><form id="newsForm">
+<input id="editId" type="hidden">
+<div class="field"><label>সংবাদের শিরোনাম *</label><input id="title" required maxlength="180"></div>
+<div class="form-grid"><div class="field"><label>ক্যাটাগরি *</label><select id="category" required><option>জাতীয়</option><option>রাজনীতি</option><option>সারাদেশ</option><option>বাকেরগঞ্জ</option><option>গারুড়িয়া</option><option>ইসলাম</option><option>খেলাধুলা</option><option>আন্তর্জাতিক</option><option>বিনোদন</option><option>অন্যান্য</option></select></div><div class="field"><label>সংবাদের ছবি</label><input id="image" type="file" accept="image/*"><small>JPG, PNG বা WebP; সর্বোচ্চ 5 MB</small></div></div>
+<div class="field"><label>সংক্ষিপ্ত বিবরণ</label><textarea id="summary" rows="3" maxlength="500"></textarea></div>
+<div class="field"><label>বিস্তারিত সংবাদ *</label><textarea id="body" required rows="9"></textarea></div>
+<button class="primary" type="submit" id="publishBtn">সংবাদ প্রকাশ করুন</button> <button class="secondary hidden" type="button" id="cancelEdit">সম্পাদনা বাতিল</button>
+<p id="formMessage" class="status hidden"></p></form></div>
+<div class="admin-box"><h2>প্রকাশিত সংবাদ</h2><div id="adminNewsList">লোড হচ্ছে...</div></div>
+</section></main>
+<script type="module" src="admin.js"></script></body></html>
